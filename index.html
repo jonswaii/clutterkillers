@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Junk removal, light demolition and hauling in Richmond, VA. Small load from $200 — one flat price from your photos, confirmed before we roll. Evenings and weekends. Message Clutter Killers photos of the job." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Junk Removal, Demolition &amp; Hauling in Richmond, VA | Clutter Killers" />
+    <meta property="og:description" content="Small load from $200. One flat price from your photos — labor, loading, hauling and disposal included. Evenings &amp; weekends in Richmond, VA." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:," />
+    <title>Junk Removal, Demolition &amp; Hauling in Richmond, VA | Clutter Killers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Clutter Killers",
+      "description": "Junk removal, light demolition and hauling in Richmond, VA. Small load from $200, one flat price quoted from customer photos with labor, loading, hauling and disposal included. Evenings and weekends.",
+      "areaServed": { "@type": "City", "name": "Richmond", "address": { "@type": "PostalAddress", "addressLocality": "Richmond", "addressRegion": "VA", "addressCountry": "US" } },
+      "priceRange": "Jobs start at $200",
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Junk removal in Richmond, VA" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Light demolition and haul-away in Richmond, VA" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hauling in Richmond, VA" } }
+      ]
+    }
+    </script>
+    <style>
+      :root {
+        --black: #0c0c0c;
+        --panel: #151515;
+        --panel-2: #1c1c1c;
+        --line: #2b2b2b;
+        --yellow: #ffc400;
+        --yellow-dark: #e0ac00;
+        --white: #f7f7f5;
+        --gray: #b8b8b2;
+        --gray-dim: #96968f;
+        --display: "Anton", "Arial Narrow", sans-serif;
+        --body: "Archivo", system-ui, -apple-system, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0; background: var(--black); color: var(--white);
+        font-family: var(--body); font-size: 17px; line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      ::selection { background: var(--yellow); color: #000; }
+      a { color: inherit; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+      :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+      /* top bar */
+      .topbar { position: sticky; top: 0; z-index: 50; background: rgba(12,12,12,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+      .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; }
+      .wordmark { font-family: var(--display); font-size: 20px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+      .wordmark span { color: var(--yellow); }
+      .topbar nav { display: flex; align-items: center; gap: 20px; }
+      .topbar nav a.navlink { color: var(--gray); text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 2px; }
+      .topbar nav a.navlink:hover { color: var(--white); }
+      @media (max-width: 760px) { .topbar nav a.navlink { display: none; } }
+
+      /* buttons */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        background: var(--yellow); color: #000; font-family: var(--body);
+        font-weight: 800; font-size: 17px; text-decoration: none; border: 0; cursor: pointer;
+        padding: 16px 26px; min-height: 54px; text-align: center;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+        transition: background .15s ease, transform .15s ease;
+      }
+      .btn:hover { background: var(--yellow-dark); }
+      .btn:active { transform: translateY(1px); }
+      .btn-small { padding: 10px 18px; min-height: 44px; font-size: 15px; }
+      .btn-ghost { background: transparent; color: var(--white); box-shadow: inset 0 0 0 2px var(--line); clip-path: none; }
+      .btn-ghost:hover { background: var(--panel-2); box-shadow: inset 0 0 0 2px var(--gray-dim); }
+      .btn-black { background: #000; color: var(--yellow); }
+      .btn-black:hover { background: #222; }
+      .btn svg { flex: none; }
+
+      /* hero */
+      .hero { padding: 52px 0 0; overflow: hidden; }
+      .hero-kicker { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--yellow); margin: 0; }
+      .hero-kicker::before { content: ""; width: 34px; height: 3px; background: var(--yellow); }
+      h1 {
+        font-family: var(--display); font-weight: 400; text-transform: uppercase;
+        font-size: clamp(46px, 9.5vw, 104px); line-height: .98; letter-spacing: .01em;
+        margin: 18px 0 0; max-width: 980px;
+      }
+      h1 .kill { color: var(--yellow); }
+      .hero-sub { color: var(--gray); max-width: 640px; margin: 22px 0 0; font-size: 19px; }
+      .hero-sub strong { color: var(--white); }
+      .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; margin: 32px 0 0; }
+      .price-badge { display: flex; align-items: baseline; gap: 10px; }
+      .price-badge .amount { font-family: var(--display); font-size: 46px; color: var(--yellow); line-height: 1; }
+      .price-badge .label { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: var(--gray); max-width: 120px; line-height: 1.3; }
+
+      /* trust bar */
+      .trustbar { margin: 36px 0 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .trustbar ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+      .trustbar li { display: flex; gap: 12px; align-items: flex-start; padding: 18px 18px 18px 0; font-weight: 700; font-size: 15.5px; line-height: 1.35; }
+      .trustbar li + li { border-left: 1px solid var(--line); padding-left: 18px; }
+      .trustbar li svg { flex: none; margin-top: 2px; }
+      .trustbar li span small { display: block; color: var(--gray); font-weight: 500; margin-top: 2px; }
+      @media (max-width: 760px) {
+        .trustbar ul { grid-template-columns: 1fr; }
+        .trustbar li { padding: 14px 0; }
+        .trustbar li + li { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+      }
+
+      .truck-strip { margin-top: 34px; }
+      .truck-strip svg { display: block; width: 100%; height: auto; }
+      .hazard { height: 14px; background: repeating-linear-gradient(-45deg, var(--yellow) 0 18px, #000 18px 36px); }
+
+      /* sections */
+      section { padding: 72px 0; }
+      section.tight { padding-top: 0; }
+      .section-head { margin-bottom: 38px; }
+      .section-head h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(36px, 6.6vw, 58px); line-height: 1.02; margin: 0; max-width: 900px; }
+      .section-head h2 span { color: var(--yellow); }
+      .section-head p { color: var(--gray); margin: 16px 0 0; max-width: 660px; font-size: 18px; }
+      .section-head p strong { color: var(--white); }
+
+      /* pricing */
+      .price-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: stretch; }
+      .price-card { background: var(--yellow); color: #000; padding: 34px 30px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%); }
+      .price-card .fact-label { font-weight: 800; text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: #4d3d00; }
+      .price-card .fact-big { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(44px, 7vw, 68px); line-height: 1; margin: 14px 0 0; }
+      .price-card p { margin: 16px 0 0; color: #33300f; font-weight: 600; font-size: 17.5px; }
+      .included { background: var(--panel); border: 1px solid var(--line); padding: 30px 28px; }
+      .included h3 { margin: 0 0 6px; font-size: 20px; font-weight: 800; }
+      .included > p { color: var(--gray); margin: 0; }
+      .check-list { list-style: none; margin: 14px 0 0; padding: 0; }
+      .check-list li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-weight: 600; }
+      .check-list li svg { flex: none; margin-top: 3px; }
+      .check-list .when { color: var(--gray); font-weight: 500; }
+      @media (max-width: 760px) { .price-grid { grid-template-columns: 1fr; } }
+
+      /* what we haul */
+      .haul-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 44px; }
+      .haul-item { padding: 24px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 52px 1fr; gap: 16px; }
+      .haul-item .num { font-family: var(--display); font-size: 28px; color: transparent; -webkit-text-stroke: 1.5px var(--yellow); line-height: 1.1; }
+      .haul-item h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 25px; margin: 0; line-height: 1.1; }
+      .haul-item p { color: var(--gray); margin: 8px 0 0; }
+      @media (max-width: 760px) { .haul-grid { grid-template-columns: 1fr; } }
+
+      /* demo */
+      .demo-band { background: var(--panel); border: 1px solid var(--line); padding: 34px 30px; }
+      .demo-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+      .demo-list li {
+        font-family: var(--display); text-transform: uppercase; font-size: 22px; letter-spacing: .02em;
+        border: 2px solid var(--line); padding: 14px 20px; background: var(--black);
+      }
+      .demo-list li span { color: var(--yellow); }
+      .demo-band p { color: var(--gray); margin: 22px 0 0; max-width: 700px; font-size: 17.5px; }
+      .demo-band p strong { color: var(--white); }
+
+      /* how it works */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .step { background: var(--panel); border: 1px solid var(--line); padding: 28px 24px 30px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%); }
+      .step .step-num { font-family: var(--display); font-size: 52px; color: var(--yellow); line-height: 1; }
+      .step h3 { font-size: 21px; margin: 16px 0 8px; font-weight: 800; }
+      .step p { color: var(--gray); margin: 0; }
+      @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+
+      /* message builder */
+      .builder { background: var(--panel); border: 1px solid var(--line); padding: 32px 28px; margin-top: 18px; }
+      .builder h3 { font-size: 22px; font-weight: 800; margin: 0 0 6px; }
+      .builder .builder-sub { color: var(--gray); margin: 0 0 24px; }
+      .field-label { display: block; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; font-size: 13px; color: var(--gray); margin: 0 0 10px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+      .chip {
+        appearance: none; cursor: pointer; background: var(--panel-2); color: var(--white);
+        border: 2px solid var(--line); border-radius: 999px; font-family: var(--body);
+        font-weight: 700; font-size: 16px; padding: 12px 20px; min-height: 48px;
+        transition: border-color .15s ease, background .15s ease, color .15s ease;
+      }
+      .chip:hover { border-color: var(--gray-dim); }
+      .chip[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); color: #000; }
+      .text-input, .msg-preview {
+        width: 100%; background: var(--black); color: var(--white);
+        border: 2px solid var(--line); border-radius: 0;
+        font-family: var(--body); font-size: 17px; padding: 14px 16px;
+      }
+      .text-input { min-height: 54px; margin-bottom: 24px; }
+      .text-input::placeholder { color: var(--gray-dim); }
+      .text-input:focus, .msg-preview:focus { outline: 2px solid var(--yellow); outline-offset: 0; border-color: var(--yellow); }
+      .msg-preview { resize: vertical; min-height: 118px; line-height: 1.55; margin-bottom: 20px; }
+      .builder-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .copy-status { color: var(--yellow); font-weight: 700; font-size: 15px; min-height: 22px; }
+
+      /* evenings & weekends */
+      .evenings { background: var(--yellow); color: #000; }
+      .evenings .section-head h2 span { color: #000; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 8px; }
+      .evenings .section-head p { color: #33300f; font-weight: 600; }
+      .evenings .section-head p strong { color: #000; }
+      .window-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .window-card { background: #000; color: var(--white); padding: 30px 28px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%); }
+      .window-card .when-label { font-weight: 800; text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: var(--yellow); }
+      .window-card .when-big { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(36px, 6vw, 52px); line-height: 1.02; margin: 12px 0 0; }
+      .window-card p { color: var(--gray); margin: 14px 0 0; }
+      .evenings .evenings-cta { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+      .evenings .evenings-note { font-weight: 700; color: #33300f; margin: 0; }
+      @media (max-width: 760px) { .window-grid { grid-template-columns: 1fr; } }
+
+      /* neighborhoods */
+      .hood-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+      .hood-list li { border: 2px solid var(--line); background: var(--panel); font-weight: 700; font-size: 16.5px; padding: 12px 18px; }
+      .hood-note { color: var(--gray); margin: 24px 0 0; max-width: 660px; font-size: 17.5px; }
+      .hood-note strong { color: var(--white); }
+
+      /* landlords / realtors / contractors */
+      .b2b-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .b2b-card { background: var(--panel); border: 1px solid var(--line); padding: 28px 24px 30px; }
+      .b2b-card h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 27px; margin: 0; line-height: 1.1; }
+      .b2b-card h3 span { color: var(--yellow); }
+      .b2b-card p { color: var(--gray); margin: 12px 0 0; }
+      @media (max-width: 860px) { .b2b-grid { grid-template-columns: 1fr; } }
+
+      /* FAQ */
+      .faq { border-top: 1px solid var(--line); }
+      .faq details { border-bottom: 1px solid var(--line); }
+      .faq summary {
+        cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+        font-weight: 800; font-size: 19px; padding: 22px 4px; min-height: 56px;
+      }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary .plus { font-family: var(--display); color: var(--yellow); font-size: 28px; line-height: 1; flex: none; transition: transform .15s ease; }
+      .faq details[open ] summary .plus { transform: rotate(45deg); }
+      .faq .faq-body { color: var(--gray); padding: 0 4px 26px; max-width: 780px; font-size: 17.5px; }
+      .faq .faq-body p { margin: 0 0 14px; }
+      .faq .faq-body p:last-child { margin-bottom: 0; }
+      .faq .faq-body strong { color: var(--white); }
+      .faq .faq-body a { color: var(--yellow); font-weight: 700; }
+
+      /* final CTA */
+      .final-cta { background: var(--yellow); color: #000; padding: 76px 0 84px; }
+      .final-cta h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 10vw, 96px); line-height: .95; margin: 0; }
+      .final-cta p { font-size: 19px; font-weight: 600; color: #33300f; max-width: 600px; margin: 20px 0 32px; }
+      .final-cta .cta-note { margin: 18px 0 0; font-size: 15px; font-weight: 600; color: #4d3d00; }
+
+      footer { padding: 40px 0 48px; }
+      .footer-inner { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between; }
+      footer .wordmark { font-size: 18px; }
+      footer p { color: var(--gray-dim); margin: 0; font-size: 15px; max-width: 560px; }
+      footer a { color: var(--gray); }
+
+      /* sticky mobile CTA */
+      .mobile-cta { display: none; }
+      @media (max-width: 760px) {
+        body { padding-bottom: calc(84px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+        .mobile-cta {
+          display: flex; align-items: center; gap: 16px;
+          position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+          background: rgba(12,12,12,.96); backdrop-filter: blur(8px);
+          border-top: 1px solid var(--line);
+          padding: 12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        }
+        .mobile-cta .mc-price { line-height: 1.15; }
+        .mobile-cta .mc-price strong { font-family: var(--display); font-weight: 400; font-size: 26px; color: var(--yellow); display: block; }
+        .mobile-cta .mc-price span { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gray); }
+        .mobile-cta .btn { flex: 1; padding: 14px 16px; font-size: 16px; }
+        section { padding: 56px 0; }
+        section.tight { padding-top: 0; }
+        .hero { padding-top: 38px; }
+        .builder, .demo-band, .included, .price-card { padding: 26px 20px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn, .chip, .faq summary .plus { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="wordmark" href="#top">Clutter <span>Killers</span></a>
+        <nav aria-label="Page sections">
+          <a class="navlink" href="#pricing">Pricing</a>
+          <a class="navlink" href="#what-we-haul">What we haul</a>
+          <a class="navlink" href="#demolition">Demolition</a>
+          <a class="navlink" href="#how">How it works</a>
+          <a class="navlink" href="#faq">FAQ</a>
+          <a class="btn btn-small" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">Message photos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="wrap">
+          <p class="hero-kicker">Richmond, VA · Evenings &amp; Weekends</p>
+          <h1>Junk Removal in Richmond, VA — <span class="kill">Demo &amp; Hauling,</span> Priced From Your Photos</h1>
+          <p class="hero-sub">No driveway negotiation. <strong>Send photos of the job, get one flat price, approve it before we roll.</strong> Labor, loading, hauling and disposal are all in that number — and we come evenings and weekends, when you're actually home.</p>
+          <div class="hero-cta">
+            <a class="btn" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
+              Message photos for your price
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+            </a>
+            <div class="price-badge">
+              <span class="amount">$200</span>
+              <span class="label">Small load from</span>
+            </div>
+          </div>
+
+          <div class="trustbar">
+            <ul>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                <span>Locally owned<small>Jon &amp; Cody — owner-operators, the guys who quote it do the work</small></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                <span>Truck + trailer ready<small>Loaded, hauled and gone in one trip</small></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                <span>Price confirmed from photos<small>One flat price before we roll — no on-site upsell</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="wrap truck-strip" aria-hidden="true">
+          <svg viewBox="0 0 900 250" role="img" aria-label="">
+            <g>
+              <rect x="96" y="86" width="86" height="58" fill="#3a3a3a" transform="rotate(-6 139 115)"/>
+              <rect x="176" y="66" width="70" height="78" fill="#f7f7f5" transform="rotate(4 211 105)"/>
+              <rect x="240" y="92" width="92" height="52" fill="#ffc400" transform="rotate(-3 286 118)"/>
+              <rect x="128" y="52" width="64" height="44" fill="#5a5a5a" transform="rotate(8 160 74)"/>
+              <rect x="262" y="58" width="16" height="88" fill="#8a8a85" transform="rotate(14 270 102)"/>
+              <rect x="70" y="112" width="52" height="34" fill="#2b2b2b" stroke="#5a5a5a" stroke-width="3"/>
+            </g>
+            <rect x="52" y="144" width="330" height="12" fill="#f7f7f5"/>
+            <rect x="52" y="156" width="330" height="8" fill="#8a8a85"/>
+            <rect x="196" y="164" width="10" height="30" fill="#8a8a85"/>
+            <circle cx="201" cy="206" r="27" fill="#151515" stroke="#f7f7f5" stroke-width="6"/>
+            <circle cx="201" cy="206" r="9" fill="#ffc400"/>
+            <path d="M382 150 L478 178" stroke="#f7f7f5" stroke-width="8"/>
+            <rect x="478" y="118" width="128" height="62" fill="#ffc400"/>
+            <rect x="492" y="84" width="58" height="36" fill="#3a3a3a" transform="rotate(-4 521 102)"/>
+            <rect x="548" y="92" width="48" height="28" fill="#f7f7f5" transform="rotate(5 572 106)"/>
+            <path d="M606 180 L606 96 L668 96 L722 140 L762 148 L762 180 Z" fill="#ffc400"/>
+            <path d="M620 110 L662 110 L700 142 L620 142 Z" fill="#0c0c0c"/>
+            <rect x="478" y="180" width="284" height="10" fill="#e0ac00"/>
+            <circle cx="540" cy="206" r="29" fill="#151515" stroke="#f7f7f5" stroke-width="6"/>
+            <circle cx="540" cy="206" r="10" fill="#ffc400"/>
+            <circle cx="700" cy="206" r="29" fill="#151515" stroke="#f7f7f5" stroke-width="6"/>
+            <circle cx="700" cy="206" r="10" fill="#ffc400"/>
+            <rect x="20" y="234" width="860" height="5" fill="#2b2b2b"/>
+            <rect x="60" y="234" width="90" height="5" fill="#ffc400"/>
+            <rect x="640" y="234" width="90" height="5" fill="#ffc400"/>
+          </svg>
+        </div>
+        <div class="hazard" aria-hidden="true"></div>
+      </div>
+
+      <!-- 1. PRICING -->
+      <section id="pricing">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Jobs Start at $200 — <span>One Flat Price From Your Photos</span></h2>
+            <p>The big franchises make you book an on-site estimate, then price your pile while they're standing in your driveway. We do it the other way: <strong>photos first, one flat price, confirmed before we roll.</strong> If the number doesn't work, nobody wasted a trip.</p>
+          </div>
+          <div class="price-grid">
+            <div class="price-card">
+              <div class="fact-label">Small load from</div>
+              <div class="fact-big">$200</div>
+              <p>That's a real load hauled away — not a per-item tease. Bigger cleanouts and demo are priced from your photos the same way: one number, up front.</p>
+              <p>One couch? Bundle it with the rest of the garage and it's worth the trip.</p>
+            </div>
+            <div class="included">
+              <h3>Your flat price includes</h3>
+              <p>Everything it takes to make it gone:</p>
+              <ul class="check-list">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                  <span>Labor &amp; loading <span class="when">— we carry it out, you don't drag it to the curb</span></span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                  <span>Hauling <span class="when">— truck and trailer, ready to go</span></span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                  <span>Disposal <span class="when">— already in the quoted price</span></span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#ffc400" stroke-width="3" stroke-linecap="square"/></svg>
+                  <span>Confirmed before we roll <span class="when">— final price from your photos, load size and access</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. WHAT WE HAUL -->
+      <section id="what-we-haul" class="tight">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>What We <span>Haul</span></h2>
+            <p>If it fits on the trailer and isn't hazardous, it goes. The jobs we price every week in Richmond:</p>
+          </div>
+          <div class="haul-grid">
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">01</div>
+              <div>
+                <h3>Furniture Removal</h3>
+                <p>Couches, sectionals, dressers, tables, bed frames — carried out from wherever they sit, stairs and tight doorways included in the photo quote.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">02</div>
+              <div>
+                <h3>Appliance Removal</h3>
+                <p>Fridges, washers, dryers, stoves, freezers and water heaters. Send a photo of the unit and where it sits and we'll price the carry-out and haul.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">03</div>
+              <div>
+                <h3>Mattress Disposal</h3>
+                <p>Mattresses and box springs, usually bundled with the rest of the room or the move-out pile so the load is worth the trip.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">04</div>
+              <div>
+                <h3>Garage, Basement &amp; Attic Cleanouts</h3>
+                <p>Years of accumulation, cleared in one evening or weekend session. Photograph the space from a couple of angles and we'll price the whole cleanout.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">05</div>
+              <div>
+                <h3>Estate &amp; Rental Cleanouts</h3>
+                <p>Whole rooms or whole units after a move, a turnover, or a loss in the family. One crew, one flat price, everything out.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">06</div>
+              <div>
+                <h3>Construction Debris Removal</h3>
+                <p>Renovation debris, drywall, lumber, flooring and fixtures from remodels and tear-outs — piled or scattered, we load it.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">07</div>
+              <div>
+                <h3>Yard Waste &amp; Storm Debris</h3>
+                <p>Brush, limbs, fencing and the pile the storm left behind, hauled off the lot so the yard is yours again.</p>
+              </div>
+            </div>
+            <div class="haul-item">
+              <div class="num" aria-hidden="true">08</div>
+              <div>
+                <h3>Not Sure What to Call It?</h3>
+                <p>Send the photos anyway. If it's junk, demo or hauling in Richmond, we'll tell you straight what it runs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. LIGHT DEMOLITION -->
+      <section id="demolition" class="tight">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Light Demolition <span>&amp; Haul-Away</span></h2>
+            <p>Most junk crews only haul what's already loose. <strong>We tear it down and haul it off in the same trip</strong> — one crew, one flat price from your photos.</p>
+          </div>
+          <div class="demo-band">
+            <ul class="demo-list">
+              <li>Sheds <span>— down &amp; gone</span></li>
+              <li>Decks</li>
+              <li>Fences</li>
+              <li>Hot tubs</li>
+              <li>Playsets</li>
+            </ul>
+            <p>That rotting shed, the deck that's done, the hot tub nobody's used in years — photograph it from a few sides, tell us what part of Richmond you're in, and we'll quote the teardown and the haul together. <strong>Nothing left behind but the empty space.</strong></p>
+            <p style="margin-top:26px;">
+              <a class="btn" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
+                Message photos of the teardown
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. HOW IT WORKS + MESSAGE BUILDER -->
+      <section id="how" class="tight">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>How It <span>Works</span></h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <h3>Message photos</h3>
+              <p>Send photos of the job through our Facebook Marketplace listing, plus what part of Richmond you're in. A few angles beats one perfect shot.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <h3>Get one flat price</h3>
+              <p>Small load from $200. Your final price comes from the photos, load size and access — labor, loading, hauling and disposal included, confirmed before we roll.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <h3>Evening or weekend pickup</h3>
+              <p>Pick a window after work or on the weekend. Jon and Cody show up with the truck and trailer, load it, haul it, done.</p>
+            </div>
+          </div>
+
+          <div class="builder">
+            <h3>Start your message</h3>
+            <p class="builder-sub">Pick what you need, drop your part of Richmond, copy the message — then send it with your photos on Marketplace.</p>
+            <span class="field-label" id="service-label">What do you need?</span>
+            <div class="chips" role="group" aria-labelledby="service-label">
+              <button type="button" class="chip" data-service="junk removal" aria-pressed="true">Junk removal</button>
+              <button type="button" class="chip" data-service="demolition and haul-away" aria-pressed="false">Demolition</button>
+              <button type="button" class="chip" data-service="hauling" aria-pressed="false">Hauling</button>
+              <button type="button" class="chip" data-service="a cleanout" aria-pressed="false">Cleanout</button>
+            </div>
+
+            <label class="field-label" for="area-input">What part of Richmond?</label>
+            <input class="text-input" id="area-input" type="text" placeholder="Your neighborhood or nearest cross street" autocomplete="off" />
+
+            <label class="field-label" for="msg-preview">Your message</label>
+            <textarea class="msg-preview" id="msg-preview" rows="4"></textarea>
+
+            <div class="builder-actions">
+              <button type="button" class="btn" id="copy-btn">Copy message</button>
+              <a class="btn btn-ghost" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
+                Open the Marketplace listing
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+              </a>
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. EVENINGS & WEEKENDS -->
+      <div class="hazard" aria-hidden="true"></div>
+      <section id="evenings-weekends" class="evenings">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Evenings &amp; Weekends <span>in Richmond</span></h2>
+            <p>Every other junk crew wants you home on a weekday. <strong>We work when you're off.</strong> After-work pickups and full weekend windows — no burning a vacation day to watch somebody haul a couch.</p>
+          </div>
+          <div class="window-grid">
+            <div class="window-card">
+              <div class="when-label">Weekdays</div>
+              <div class="when-big">Usually after 4pm</div>
+              <p>Home from work, pile's gone before dinner. Built for working homeowners and move-out deadlines.</p>
+            </div>
+            <div class="window-card">
+              <div class="when-label">Weekends</div>
+              <div class="when-big">Anytime</div>
+              <p>Saturday garage cleanout, Sunday rental turnover — pick the window and we'll be there with the trailer.</p>
+            </div>
+          </div>
+          <div class="evenings-cta">
+            <a class="btn btn-black" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
+              Message photos for your price
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+            </a>
+            <p class="evenings-note">Small load from $200 · Flat price from your photos</p>
+          </div>
+        </div>
+      </section>
+      <div class="hazard" aria-hidden="true"></div>
+
+      <!-- 6. NEIGHBORHOODS -->
+      <section id="neighborhoods">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Richmond Neighborhoods <span>We Serve</span></h2>
+            <p>Clutter Killers is Richmond-only — owner-operators who know the alleys, the stairs and the no-driveway carry-outs.</p>
+          </div>
+          <ul class="hood-list">
+            <li>Fan District</li>
+            <li>Church Hill</li>
+            <li>Scott's Addition</li>
+            <li>Museum District</li>
+            <li>Carytown</li>
+            <li>Jackson Ward</li>
+            <li>Shockoe Bottom</li>
+            <li>Manchester</li>
+            <li>Forest Hill</li>
+            <li>Oregon Hill</li>
+            <li>West End</li>
+            <li>Northside</li>
+            <li>Southside</li>
+          </ul>
+          <p class="hood-note">Rowhouse stairs in Church Hill, alley access in the Fan, a basement cleanout in Forest Hill — <strong>access is part of the photo quote</strong>, so tell us where in Richmond you are when you send the photos.</p>
+        </div>
+      </section>
+
+      <!-- 7. LANDLORDS / REALTORS / CONTRACTORS -->
+      <section id="commercial" class="tight">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>For Landlords, Realtors <span>&amp; Contractors</span></h2>
+            <p>Repeat work gets the same deal as everyone else: photos in, one flat price, evenings and weekends so your schedule doesn't stop.</p>
+          </div>
+          <div class="b2b-grid">
+            <div class="b2b-card">
+              <h3>Landlords <span>&amp; Property Managers</span></h3>
+              <p>Rental turnovers, eviction and estate cleanouts, furniture and appliances left behind — cleared on a weekend so the unit can turn. Send photos of the unit, get the flat price, book the window.</p>
+            </div>
+            <div class="b2b-card">
+              <h3>Realtors</h3>
+              <p>Pre-listing cleanouts and downsizing hauls. The garage, basement or whole house that has to be empty before photos — priced from your photos before anyone rolls.</p>
+            </div>
+            <div class="b2b-card">
+              <h3>Contractors</h3>
+              <p>Jobsite debris and renovation tear-outs hauled after your crew knocks off. Light demo too — sheds, decks and fences down and gone in one trip.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. FAQ -->
+      <section id="faq" class="tight">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Junk Removal Cost in Richmond <span>— FAQ</span></h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>How much does junk removal cost in Richmond?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p>With Clutter Killers, a <strong>small load starts at $200</strong>. Your exact price is one flat number quoted from your photos — it depends on load size and access, and it already includes labor, loading, hauling and disposal.</p>
+                <p>Garage, basement and estate cleanouts and light demolition are priced the same way: send photos, get the number, approve it before we roll. No on-site estimate, no driveway negotiation.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Is $200 a minimum fee?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p>No — <strong>$200 is our small-load price</strong>, a real load hauled away, not a fee for showing up. We're built for loads, cleanouts and demo, not single-item runs.</p>
+                <p>Got one couch? Bundle it with the rest of the garage, the mattress and the boxes, and the trip is worth it for both of us.</p>
+              </div>
+            </details>
+            <details>
+              <summary>How does pricing from photos work?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p>Message us photos of everything that needs to go — a few angles, plus stairs, gates or tight access — and what part of Richmond you're in. We come back with <strong>one flat price</strong> covering labor, loading, hauling and disposal.</p>
+                <p>You approve the number before we roll. That's the number. Start with the message builder above, then <a href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">send it with your photos on Marketplace</a>.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What won't you take?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p><strong>Hazardous materials</strong> — chemicals, fuels, solvents, asbestos and anything that needs special hazardous-waste handling. Those need the city's hazardous waste route, not a trailer.</p>
+                <p>Everything else — furniture, appliances, mattresses, cleanout loads, construction debris, yard waste, and light demolition like sheds, decks, fences, hot tubs and playsets — send photos and we'll price it.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Isn't there a free city pickup?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p>Yes, and we'll tell you straight: the <strong>City of Richmond's Bulk &amp; Brush program is free</strong> — biweekly curbside collection on your recycling week. If you can drag it to the curb and wait for your week, use it.</p>
+                <p>Paying us beats it when the stuff is inside, up or down stairs, too much for one curbside set-out, or on a deadline — a move-out, a turnover, a closing. We carry it out from where it sits, evenings and weekends, and it's gone in one trip.</p>
+              </div>
+            </details>
+            <details>
+              <summary>When can you come?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p><strong>Weekends anytime, weekdays usually after 4pm.</strong> That's the whole point — we're the evening and weekend crew, so you don't have to take off work to get a pile hauled.</p>
+                <p>Message your photos first, approve the flat price, then we lock the window.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Where in Richmond do you work?<span class="plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">
+                <p>Richmond, VA — including the Fan District, Church Hill, Scott's Addition, the Museum District, Carytown, Jackson Ward, Shockoe Bottom, Manchester, Forest Hill, Oregon Hill, the West End, Northside and Southside.</p>
+                <p>Tell us your neighborhood or nearest cross street when you send photos; access is part of the quote.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <div class="hazard" aria-hidden="true"></div>
+      <section class="final-cta">
+        <div class="wrap">
+          <h2>Got clutter?<br />Kill it.</h2>
+          <p>Send photos of the job and what part of Richmond you're in. Small load from $200 — one flat price, confirmed before we roll, labor and disposal included.</p>
+          <a class="btn btn-black" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
+            Message photos for your price
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+          </a>
+          <p class="cta-note">Evenings &amp; weekends · Weekdays usually after 4pm · Richmond, VA</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <span class="wordmark">Clutter <span>Killers</span></span>
+        <p>Junk removal, light demolition &amp; hauling in Richmond, VA. Locally owned and run by Jon &amp; Cody, owner-operators. <a href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">Message us on Marketplace</a>.</p>
+      </div>
+    </footer>
+
+    <!-- sticky mobile CTA -->
+    <div class="mobile-cta">
+      <div class="mc-price">
+        <strong>$200</strong>
+        <span>Small load from</span>
+      </div>
+      <a class="btn" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">Message photos</a>
+    </div>
+
+    <script>
+      (function () {
+        var service = "junk removal";
+        var chips = document.querySelectorAll(".chip");
+        var areaInput = document.getElementById("area-input");
+        var preview = document.getElementById("msg-preview");
+        var copyBtn = document.getElementById("copy-btn");
+        var copyStatus = document.getElementById("copy-status");
+        var edited = false;
+
+        function buildMessage() {
+          var area = areaInput.value.trim();
+          var where = area ? " I'm in " + area + ", Richmond." : " I'm in Richmond.";
+          return "Hey Clutter Killers — I need " + service + " help." + where +
+            " Here are photos of the job. What would the flat price be, and what evening or weekend window works?";
+        }
+
+        function refresh() {
+          if (!edited) preview.value = buildMessage();
+        }
+
+        chips.forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+            chip.setAttribute("aria-pressed", "true");
+            service = chip.getAttribute("data-service");
+            edited = false;
+            refresh();
+          });
+        });
+
+        areaInput.addEventListener("input", function () { edited = false; refresh(); });
+        preview.addEventListener("input", function () { edited = true; });
+
+        copyBtn.addEventListener("click", function () {
+          var text = preview.value;
+          function done() {
+            copyStatus.textContent = "Copied — paste it in the Marketplace message with your photos.";
+          }
+          function fallback() {
+            preview.focus();
+            preview.select();
+            try {
+              document.execCommand("copy");
+              done();
+            } catch (e) {
+              copyStatus.textContent = "Copy didn't work here — long-press the message to copy it manually.";
+            }
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+        });
+
+        refresh();
+      })();
+    </script>
+  </body>
+</html>
