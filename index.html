@@ -307,6 +307,7 @@
               Message photos for your price
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
             </a>
+            <a class="btn btn-ghost" href="mailto:clutterkillershauling@gmail.com?subject=Flat%20quote%20request&amp;body=ZIP%3A%20%0D%0AItems%2Fmaterial%3A%20%0D%0AStairs%2Faccess%3A%20%0D%0APreferred%20window%3A%20%0D%0A%0D%0APlease%20attach%20photos%20before%20sending.">Email photos for a flat quote</a>
             <div class="price-badge">
               <span class="amount">$200</span>
               <span class="label">Small load from</span>
@@ -509,7 +510,7 @@
             <div class="step">
               <div class="step-num">1</div>
               <h3>Message photos</h3>
-              <p>Send photos of the job through our Facebook Marketplace listing, plus what part of Richmond you're in. A few angles beats one perfect shot.</p>
+              <p>Send photos of the job by email or through our Facebook Marketplace listing, plus what part of Richmond you're in. A few angles beats one perfect shot.</p>
             </div>
             <div class="step">
               <div class="step-num">2</div>
@@ -525,7 +526,7 @@
 
           <div class="builder">
             <h3>Start your message</h3>
-            <p class="builder-sub">Pick what you need, drop your part of Richmond, copy the message — then send it with your photos on Marketplace.</p>
+            <p class="builder-sub">Choose a service and enter your neighborhood. Open an email draft or copy the message for Marketplace. Attach photos before sending.</p>
             <span class="field-label" id="service-label">What do you need?</span>
             <div class="chips" role="group" aria-labelledby="service-label">
               <button type="button" class="chip" data-service="junk removal" aria-pressed="true">Junk removal</button>
@@ -541,6 +542,7 @@
             <textarea class="msg-preview" id="msg-preview" rows="4"></textarea>
 
             <div class="builder-actions">
+              <a id="email-quote" class="btn btn-ghost" href="mailto:clutterkillershauling@gmail.com?subject=Flat%20quote%20request&amp;body=ZIP%3A%20%0D%0AItems%2Fmaterial%3A%20%0D%0AStairs%2Faccess%3A%20%0D%0APreferred%20window%3A%20%0D%0A%0D%0APlease%20attach%20photos%20before%20sending.">Email photos for a flat quote</a>
               <button type="button" class="btn" id="copy-btn">Copy message</button>
               <a class="btn btn-ghost" href="https://www.facebook.com/marketplace/item/1667619851588555" target="_blank" rel="noopener">
                 Open the Marketplace listing
@@ -548,6 +550,7 @@
               </a>
               <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
             </div>
+            <p style="overflow-wrap: anywhere">No email app? Send photos to clutterkillershauling@gmail.com.</p>
           </div>
         </div>
       </section>
@@ -732,6 +735,8 @@
         var preview = document.getElementById("msg-preview");
         var copyBtn = document.getElementById("copy-btn");
         var copyStatus = document.getElementById("copy-status");
+        var emailLink = document.getElementById("email-quote");
+        var emailTemplate = emailLink.href.split("body=");
         var edited = false;
 
         function buildMessage() {
@@ -743,6 +748,9 @@
 
         function refresh() {
           if (!edited) preview.value = buildMessage();
+          var intro = preview.value.trim().replace(/\r?\n/g, "\r\n");
+          emailLink.href = emailTemplate[0] + "body=" +
+            encodeURIComponent(intro + "\r\n\r\n").replace(/'/g, "%27") + emailTemplate[1];
         }
 
         chips.forEach(function (chip) {
@@ -756,7 +764,7 @@
         });
 
         areaInput.addEventListener("input", function () { edited = false; refresh(); });
-        preview.addEventListener("input", function () { edited = true; });
+        preview.addEventListener("input", function () { edited = true; refresh(); });
 
         copyBtn.addEventListener("click", function () {
           var text = preview.value;
