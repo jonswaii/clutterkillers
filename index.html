@@ -736,6 +736,7 @@
         var copyBtn = document.getElementById("copy-btn");
         var copyStatus = document.getElementById("copy-status");
         var emailLink = document.getElementById("email-quote");
+        var heroEmail = document.querySelector('.hero-cta a[href^="mailto:"]');
         var emailTemplate = emailLink.href.split("body=");
         var edited = false;
 
@@ -746,11 +747,12 @@
             " Here are photos of the job. What would the flat price be, and what evening or weekend window works?";
         }
 
-        function refresh() {
+        function refresh(syncHero) {
           if (!edited) preview.value = buildMessage();
           var intro = preview.value.trim().replace(/\r?\n/g, "\r\n");
           emailLink.href = emailTemplate[0] + "body=" +
             encodeURIComponent(intro + "\r\n\r\n").replace(/'/g, "%27") + emailTemplate[1];
+          if (syncHero) heroEmail.href = emailLink.href;
         }
 
         chips.forEach(function (chip) {
@@ -759,12 +761,12 @@
             chip.setAttribute("aria-pressed", "true");
             service = chip.getAttribute("data-service");
             edited = false;
-            refresh();
+            refresh(true);
           });
         });
 
-        areaInput.addEventListener("input", function () { edited = false; refresh(); });
-        preview.addEventListener("input", function () { edited = true; refresh(); });
+        areaInput.addEventListener("input", function () { edited = false; refresh(true); });
+        preview.addEventListener("input", function () { edited = true; refresh(true); });
 
         copyBtn.addEventListener("click", function () {
           var text = preview.value;
@@ -788,7 +790,7 @@
           }
         });
 
-        refresh();
+        refresh(false);
       })();
     </script>
   </body>
