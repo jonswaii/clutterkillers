@@ -539,7 +539,8 @@
             <input class="text-input" id="area-input" type="text" placeholder="Town, neighborhood or ZIP code" autocomplete="off" />
 
             <label class="field-label" for="msg-preview">Your message</label>
-            <textarea class="msg-preview" id="msg-preview" rows="4"></textarea>
+            <textarea class="msg-preview" id="msg-preview" rows="5" aria-describedby="message-note"></textarea>
+            <p id="message-note" class="builder-sub" role="status"></p>
 
             <div class="builder-actions">
               <a id="email-quote" class="btn btn-ghost" href="mailto:clutterkillershauling@gmail.com?subject=Flat%20quote%20request&amp;body=ZIP%3A%20%0D%0AItems%2Fmaterial%3A%20%0D%0AStairs%2Faccess%3A%20%0D%0APreferred%20window%3A%20%0D%0A%0D%0APlease%20attach%20photos%20before%20sending.">Email photos for a flat quote</a>
@@ -738,17 +739,32 @@
         var emailLink = document.getElementById("email-quote");
         var heroEmail = document.querySelector('.hero-cta a[href^="mailto:"]');
         var emailTemplate = emailLink.href.split("body=");
-        var edited = false;
+        var note = document.getElementById("message-note");
+        var serviceLine = "Hey Clutter Killers — I need " + service + " help.";
+        var areaLine = "Pickup location: [town or ZIP]";
+        var manualService = false;
+        var manualArea = false;
+        preview.value = serviceLine + "\n" + areaLine +
+          "\nCould you quote this job and suggest an evening or weekend pickup?";
 
-        function buildMessage() {
-          var area = areaInput.value.trim();
-          var where = area ? " Pickup location: " + area + "." : "";
-          return "Hey Clutter Killers — I need " + service + " help." + where +
-            " Here are photos of the job. What would the flat price be, and what evening or weekend window works?";
+        // Only replace an intact generated line. Never infer locations from free text.
+        function updateLine(previous, next) {
+          var lines = preview.value.split("\n");
+          var index = lines.indexOf(previous);
+          if (index < 0 || index !== lines.lastIndexOf(previous)) return false;
+          lines[index] = next;
+          preview.value = lines.join("\n");
+          return true;
         }
 
         function refresh(syncHero) {
-          if (!edited) preview.value = buildMessage();
+          copyStatus.textContent = "";
+          var manual = [];
+          if (manualArea) manual.push("pickup location");
+          if (manualService) manual.push("service");
+          note.textContent = (manual.length ? "Update the " + manual.join(" and ") +
+            " directly in your message. Your edits are preserved. " : "") +
+            "Attach photos before sending.";
           var intro = preview.value.trim().replace(/\r?\n/g, "\r\n");
           emailLink.href = emailTemplate[0] + "body=" +
             encodeURIComponent(intro + "\r\n\r\n").replace(/'/g, "%27") + emailTemplate[1];
@@ -760,13 +776,20 @@
             chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
             chip.setAttribute("aria-pressed", "true");
             service = chip.getAttribute("data-service");
-            edited = false;
+            var next = "Hey Clutter Killers — I need " + service + " help.";
+            manualService = !updateLine(serviceLine, next);
+            if (!manualService) serviceLine = next;
             refresh(true);
           });
         });
 
-        areaInput.addEventListener("input", function () { edited = false; refresh(true); });
-        preview.addEventListener("input", function () { edited = true; refresh(true); });
+        areaInput.addEventListener("input", function () {
+          var next = "Pickup location: " + (areaInput.value.trim() || "[town or ZIP]");
+          manualArea = !updateLine(areaLine, next);
+          if (!manualArea) areaLine = next;
+          refresh(true);
+        });
+        preview.addEventListener("input", function () { refresh(true); });
 
         copyBtn.addEventListener("click", function () {
           var text = preview.value;
